@@ -29,3 +29,4 @@ Go to (Indices Settings)[http://datamnom.dev:5601/#/settings/indices/?_g=()] and
 1. Choose **name** for field
 1. Click **apply**
 1. Check out who FL spends the most money on in an awesome pie chart!
+[cheat mode](http://datamnom.dev:5601/#/visualize/create?type=pie&indexPattern=flvendors&_g=(time:(from:now-2y,mode:quick,to:now))&_a=(filters:!(),linked:!f,query:(query_string:(analyze_wildcard:!t,query:'*')),vis:(aggs:!((id:'1',params:(field:amount),schema:metric,type:sum),(id:'2',params:(field:name,order:desc,orderBy:'1',size:5),schema:segment,type:terms)),listeners:(),params:(addLegend:!t,addTooltip:!t,isDonut:!f,shareYAxis:!t),type:pie)))
