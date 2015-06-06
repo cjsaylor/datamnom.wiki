@@ -28,4 +28,4 @@ Go to (Indices Settings)[http://datamnom.dev:5601/#/settings/indices/?_g=()] and
 1. Choose **Terms**
 1. Choose **name** for field
 1. Click **apply**
-1. Check out who FL spends the most money on
+1. Check out who FL spends the most money on in an awesome pie chart!
