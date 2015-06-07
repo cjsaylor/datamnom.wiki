@@ -83,7 +83,7 @@ Go to (Indices Settings)[http://datamnom.dev:5601/#/settings/indices/?_g=()] and
 1. Time-field name `date`
 1. Click **Create**
 1. Click on [Discover Tab](http://datamnom.dev:5601/#/discover)
-1. In top right corner, click **Last 15 Minutes**, and change the time to something like 2 years.
+1. In top right corner, click **Last 15 Minutes**, and change the time to something like 5 years.
 1. It should show a graph with bars at the top and bunch of entries below, this is the raw data.  This means it's working so far, if you don't see this then something isn't working, or the import is not far enough along yet.  If data is still importing keep in mind it won't be showing full data, but you can start playing before it is finished.
 
 ## First graph
