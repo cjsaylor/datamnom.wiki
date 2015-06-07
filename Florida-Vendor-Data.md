@@ -5,8 +5,8 @@ Need to be onboarded enough to have http://datamnom.dev:5601/ working, see the r
 **Note:** We're working on improving the import data procedure, so these instructions will probably change.
 
 1. [Download vendor file](https://github.com/Code-for-Miami/FL-vendor-data) - the 2013 data
-1. Unzip and copy the data file (the really big one in the zip) to the `inbound/` folder in the project.  Make sure the name is `FY2013.txt` as currently it is hard coded (this will be changing soon).
-1. Create a new file at `inbound/FY2013.json`, use the example config file contents below.
+1. Unzip and copy the data file (the really big one in the zip) to the `inbound/` folder in the project.  Make sure the name is `FY2013.txt`, to match the example configuration below.
+1. Create a new file at `inbound/FY2013.json`, use the example config file contents below.  Note that this file name is currently hard-coded, but that may change soon.
 1. `node bin/datamnom.js` - this should take a while (This is processing a gig of data so it takes time to import), it will import the data.  While you are waiting, you can follow the Settings section below.
 
 **inbound/FY2013.json** Example Contents (use in step 3 above):
