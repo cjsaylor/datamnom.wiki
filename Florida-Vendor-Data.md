@@ -77,7 +77,7 @@ Need to be onboarded enough to have http://datamnom.dev:5601/ working, see the r
 * Time-field name `date`
 
 ## Settings
-Go to (Indices Settings)[http://datamnom.dev:5601/#/settings/indices/?_g=()] and it should be asking for index name.
+Go to [Indices Settings](http://datamnom.dev:5601/#/settings/indices/?_g=()) and it should be asking for index name.
 
 1. For pattern, enter `flvendors`
 1. Time-field name `date`
